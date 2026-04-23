@@ -1,0 +1,7 @@
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.exe.config
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.exe
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\bin\Debug\MemberClassPartOne.pdb
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.csproj.AssemblyReference.cache
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.csproj.CoreCompileInputs.cache
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.exe
+D:\Files\Amikom\Tugas\Semester 2\Pemrograman\MemberClassPartOne\MemberClassPartOne\obj\Debug\MemberClassPartOne.pdb
